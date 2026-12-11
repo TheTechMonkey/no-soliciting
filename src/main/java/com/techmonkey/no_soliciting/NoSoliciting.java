@@ -14,7 +14,7 @@ import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 
@@ -42,7 +42,7 @@ public final class NoSoliciting implements ModInitializer {
                         BlockBehaviour.Properties.of()
                                 .setId(ResourceKey.create(Registries.BLOCK, signId))
                                 .strength(0.8F)
-                                .sound(SoundType.WOOD)
+                                .sound(BlockSoundSets.WOOD)
                                 .noOcclusion()
                 )
         );

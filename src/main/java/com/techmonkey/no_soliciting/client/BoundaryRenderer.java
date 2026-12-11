@@ -1,7 +1,7 @@
 package com.techmonkey.no_soliciting.client;
 
 import com.mojang.blaze3d.vertex.PoseStack;
-import net.fabricmc.fabric.api.client.rendering.v1.level.LevelRenderContext;
+import net.fabricmc.fabric.api.client.rendering.v1.level.LevelSubmitContext;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.multiplayer.ClientLevel;
 import net.minecraft.client.renderer.rendertype.RenderTypes;
@@ -165,7 +165,7 @@ public final class BoundaryRenderer {
         return terrainY;
     }
 
-    public static void render(LevelRenderContext context) {
+    public static void render(LevelSubmitContext context) {
         Minecraft minecraft = Minecraft.getInstance();
         if (center == null
                 || boundary == null
